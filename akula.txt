@@ -1,0 +1,224 @@
+=== PHONOLOGY / ORTHOGRAPHY ===
+    m | m
+    n | n
+    l | l
+    p | p
+    t | t
+    s | s
+    k | k
+    f | f
+    x | ʃ
+    a | a
+    i | i
+    u | u
+
+    note: ʔ is inserted intervocalically
+
+=== PHONOTACTICS ===
+    (C)V
+
+=== SYLLABLES ===
+    a
+    i
+    u
+    ma
+    mi
+    mu
+    na
+    ni
+    nu
+    pa
+    pi
+    pu
+    ta
+    ti
+    tu
+    sa
+    si
+    su
+    ka
+    ki
+    ku
+    fa
+    fi
+    fu
+    xa
+    xi
+    xu
+    la
+    li
+    lu
+
+=== PROSODY ===
+    stress goes on the first syllable of a word, excluding any prefixes
+    represented here using an acute accent on the stressed vowel
+
+=== VOCAB ===
+    == verbs ==
+        li    be (TRANS); exist (INTRANS)
+        fali  make/create
+        laxa  walk
+        mamu  consume (eat, drink)
+        kula  talk/say [OBJ: thing said] [nu: to whom]
+        linu  see
+        kifu  hear
+        sasi  know (information)
+        tupu  sleep
+        fula  die/kill (ABS: tifula titu -> i die, ERG: tifula ti latu -> i kill you)
+        laxu  swim
+        manu  give [nu: to whom]
+        nimi  love
+
+    == nouns ==
+        samu    fish (samuna - fishes)
+        tula    person
+        paxa    cat
+        lila    water
+        kalila  river
+        milila  large body of water
+        famu    fire
+
+        == nominalised verbs ==
+            mamu  food
+            
+    == adjectives ==
+        pona  happy/good (in the speaker's opinion)
+        taku  sad/bad (in the speaker's opinion)
+        umi   big
+        salu  small
+
+    == postpositions ==
+        na    in/on/at (static -> starting at place, not moving out from there)
+        nu    into/onto/to (directional -> starting outside, moving into place)
+        xi    with/by means of
+        pu    from (starting at place, moving outside)
+        nupu  through (movement -> starting outside, moving through, ending outside)
+
+
+=== GRAMMAR ===
+    word order - VSO
+
+    == pronouns ==
+        PERS-CASE
+
+        ti    1SG        1st person singular
+        tila  1PL.IN     1st person plural inclusive
+        tiku  1PL.EX     1st person plural exclusive
+        la    2GNR       2nd person generic
+        lana  2SGV       2nd person singulative
+        ku    3GNR.AN    3rd person generic animate
+        ki    3GNR.INAN  3rd person generic inanimate
+        kuna  3SGV.AN    3rd person singulative animate
+        kina  3SGV.INAN  3rd person singulative inanimate
+
+    == verb conjugation ==
+        PERS-verb-TEN
+
+        ergative-absolutive
+
+        == person ==
+            ti-  1st person (1)
+            la-  2nd person (2)
+            ku-  3rd person (3)
+            a-   impersonal (IMPRS)
+
+        == tense ==
+            -    non-future (NFUT)
+            -pi  future     (FUT)
+
+        == nominalisation ==
+            can nominalise by just using the verb as a noun (meaning does not follow a particular rule as of yet)
+
+    == noun declension ==
+        DEF-noun-NUM-CASE
+
+        == classes ==
+            (so far only used for pronouns)
+            animate
+            inanimate
+
+        == number ==
+            -    general     (GNR) (does not specify number)
+            -na  singulative (SGV) (can be used to emphasis one specific singular thing)
+
+        == definiteness ==
+            i-  definite   (DEF)  (refers to specific things of which speaker and listener have shared knowledge)
+            -   indefinite (NDEF) (refers to new things being introduced, or a generic instance of something)
+
+        == case ==
+            -    absolutive     (ABS) (subject of intransitive verb, object of transitive verb)
+            -tu  ergative       (ERG) (agent of a transitive verb)
+            -sa  genitive       (GEN)
+            -xa  postpositional (POST) (postpositional phrases treated as adjunct; verb may be intransitive)
+    
+    == adjectives ==
+        remain unchanged. positioned after their noun
+
+
+=== EXAMPLES ===
+    i'm drinking water
+    1- consume-NFUT 1SG-ERG NDEF-water-GNR-ABS
+    ti-mamu-   ø    ti- tu  ø-   lila- ø-  ø
+    timámu títu líla
+
+    the fish (pl.) will be eaten
+    IMPRS-consume-FUT DEF-fish-GNR-ABS
+    a-    mamu-   pi  i-  samu-ø-  ø
+    amámupi isámu
+
+    the fish (pl.) will eat
+    3- consume-FUT DEF-fish-GNR-ABS
+    ku-mamu-   pi  i-  samu-ø-  ø
+    kumámupi isámu
+
+    the fish (pl.) will consume water
+    3- consume-FUT DEF-fish-GNR-ERG NDEF-water-GNR-ABS
+    ku-mamu-   pi  i-  samu-ø-  tu  ø-   lila- ø-  ø
+    kumámupi isámutu líla
+
+    i talked to them (pl.)
+    1- talk-NFUT 1SG-ABS 3GNR.AN-POST to
+    ti-kula-ø    ti- ø   ku     -xa   nu
+    tikúla tí kúxa nú
+
+    i gave water to them (sg.)
+    1- give-NFUT 1SG-ERG NDEF-water-GNR-ABS 3SGV.AN-POST to
+    ti-manu-ø    ti- tu  ø-   lila- ø-  ø   kuna-   xa   nu
+    timánu títu líla kúnaxa nú
+
+    we're (incl.) walking
+    1- walk-NFUT 1PL.IN-ABS
+    ti-laxa-ø    tila-  ø
+    tiláxa tíla
+
+    your cat is swimming in the river
+    3- swim-NFUT DEF-cat- SGV-ABS 2SGV-GEN DEF-river- GNR-POST in
+    ku-laxu-ø    i-  paxa-na- ø   lana- sa  i-  kalila-ø-  xa   na
+    kuláxu ipáxana lánasa ikálilaxa ná
+
+    i'll cook a fish (lit: i'll give a fish to the fire)
+    1- give-FUT 1SG-ERG NDEF-fish-GNR-ABS DEF-fire-GNR-POST to
+    ti-manu-pi  ti- tu  ø-   samu-ø-  ø   i-  famu-ø-  xa   nu
+    timánupi títu sámu ifámuxa nú
+
+    your cat is small.
+    3- be-NFUT DEF-cat- SGV-ABS 2GNR-GEN small
+    ku-li-ø    i-  paxa-na- ø   la-  sa  salu
+    kulí ipáxana lása sálu
+
+    i will feed it. (lit: i will give food to it)
+    1- give-FUT 1SG-ERG NDEF-food-GNR-ABS 3SGV.AN-POST to
+    ti-manu-pi  ti- tu  ø-   mamu-ø-  ø   kuna-   xa   nu
+    timánupi títu mámu kúnaxa nú
+
+
+
+
+
+=== TODO ===
+    questions
+    relative clauses
+    vocative question mark ? ?
+    think about noun classes
+    verb nominalisation (gerunds and such?)
+    do i want a non latin script
